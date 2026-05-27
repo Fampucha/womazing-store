@@ -1,0 +1,51 @@
+/* Extends */
+
+%button {
+  padding: 22px 50px;
+  background: $primary-color;
+  color: $bg-color;
+  display: block;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.5s ease;
+  border-radius: 0;
+
+  &:hover {
+    background: #509498;
+    color: $bg-color;
+  }
+}
+// @extend %button;
+
+%button-ghost {
+  padding: 22px 50px;
+  border: 1px solid $primary-color;
+  color: $primary-color;
+  background: $bg-color;
+  display: block;
+  text-align: center;
+  transition: all 0.5s ease;
+  border-radius: 0;
+
+  &:hover {
+    background: $primary-color;
+    color: $bg-color;
+  }
+}
+// @extend %button-ghost;
+
+%input {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  border-bottom: 1px solid $text-color;
+  inline-size: 100%;
+
+  &::placeholder {
+    color: #868686;
+    font-size: 17px;
+    letter-spacing: $text-letter-spacing;
+    opacity: 1;
+  }
+}
+// @extend %input;

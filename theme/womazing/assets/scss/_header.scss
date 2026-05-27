@@ -1,0 +1,138 @@
+/* Header */
+
+.header-sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: transparent;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+
+  &.is-scrolled {
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .menu-wrapper{
+    padding: 45px 0 35px;
+    transition: padding 0.3s ease;
+    @media #{$md}{
+      padding: 30px 0 20px;
+    }
+
+    .logo {
+      vertical-align: middle;
+    }
+    .site-header{
+      position: relative;
+      z-index: 100;
+      display: flex;
+      @media #{$md}{
+        justify-content: end;
+      }
+
+      .navbar-toggler {
+        padding: 0;
+        border: none;
+      }
+
+      .mobile-dropdown {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        background: $primary-color;
+        padding: 24px 20px;
+
+        transform: translateY(-20px);
+        opacity: 0;
+        visibility: hidden;
+
+        transition: all 0.3s ease;
+        z-index: 99;
+
+        &.is-open {
+          transform: translateY(0);
+          opacity: 1;
+          visibility: visible;
+        }
+
+        .mobile-dropdown__list {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+
+          li {
+            padding: 12px 0;
+            a {
+              color: $bg-color;
+              text-decoration: none;
+            }
+          }
+        }
+      }
+    }
+    .header-right {
+      display: inline-flex;
+
+      .call-header {
+        display: inline-flex;
+        align-items: center;
+        font-size: 15px;
+
+        &:before {
+          content: '';
+          display: inline-block;
+          background: url("../img/call.svg") no-repeat center center;
+          width: 27px;
+          height: 27px;
+          margin: 0 9px 0 4px;
+          transition: all 0.5s ease;
+        }
+
+        &:hover::before {
+          background: url("../img/call_hover.svg") no-repeat center center;
+        }
+      }
+
+      .header-cart {
+        position: relative;
+        display: inline-block;
+
+        .shopping-bag {
+          background: url("../img/shopping-bag.svg") no-repeat center center;
+          display: inline-block;
+          width: 24px;
+          height: 24px;
+          //margin-left: 67px;
+        }
+
+        .cart-count {
+          position: absolute;
+          top: -9px;
+          right: -10px;
+          background: $additional-primary-color;
+          color: $bg-color;
+          width: 15px;
+          height: 15px;
+          font-size: 9px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  &.is-scrolled .menu-wrapper {
+    padding: 20px 0 20px;
+
+    @media #{$md} {
+      padding: 15px 0;
+    }
+  }
+}
+

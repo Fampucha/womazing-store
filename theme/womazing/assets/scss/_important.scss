@@ -1,0 +1,50 @@
+/* Important */
+
+.important__content {
+  padding-top: 128px;
+}
+.important__items {
+
+  .important__item {
+    width: 100%;
+    max-width: 305px;
+    @media #{$md}{
+      max-width: 100%;
+      padding-bottom: 30px;
+    }
+
+    .important__icon {
+      padding-bottom: 37px;
+      margin-top: -2px;
+      @media #{$md}{
+        padding-bottom: 15px;
+      }
+    }
+
+    .important__title {
+      font-size: 25px;
+      padding-bottom: 20px;
+
+      @media #{$md}{
+        padding-bottom: 10px;
+      }
+    }
+
+    .important__text {
+      letter-spacing: 0.027em;
+      width: 305px;
+
+      @media #{$md}{
+        width: 100%;
+      }
+    }
+  }
+
+  .col-lg-4:nth-of-type(3) .important__item {
+    padding-left: 4px;
+
+    @media #{$md}{
+      padding-left: 0;
+    }
+  }
+}

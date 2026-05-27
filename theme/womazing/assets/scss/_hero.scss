@@ -1,0 +1,155 @@
+/* Hero */
+
+.hero {
+  padding: 120px 0 60px;
+  margin-top: -120px;
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 44%;
+    height: 100%;
+    background: $section-bg-color;
+    z-index: 0;
+  }
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero__left {
+    @media #{$xs} {
+      order: 2;
+    }
+
+    .hero__title {
+      font-size: 55px;
+      line-height: 1.1em;
+      letter-spacing: $text-letter-spacing;
+      margin: 0;
+      padding-top: 43px;
+      @media #{$md}{
+        font-size: 36px;
+      }
+      @media #{$xs}{
+        padding-top: 20px;
+      }
+    }
+
+    .hero__desc {
+      width: 385px;
+      font-size: 20px;
+      text-align: right;
+      padding: 45px 0 52px;
+      margin: 0;
+      line-height: $text-line-height;
+      letter-spacing: $text-letter-spacing;
+      @media #{$md}{
+        width: 100%;
+        padding: 30px 0 25px;
+        font-size: 18px;
+      }
+    }
+
+    .hero__buttons {
+      margin-left: 75px;
+      @media #{$md}{
+        margin-left: 0px;
+        display: flex;
+        justify-content: end;
+      }
+    }
+
+    .hero__btn_left {
+      width: 67px;
+      height: 67px;
+      background: #6E9C9F10;
+      transition: all 0.5s ease;
+
+      &:hover {
+        background: #6E9C9F50;
+      }
+    }
+    .hero__btn_right {
+      height: 67px;
+      width: 205px;
+      letter-spacing: 0.04em;
+    }
+  }
+
+  .hero__right {
+    @media #{$xs} {
+      order: 1;
+    }
+
+    .hero__image-slide {
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      @media #{$xs}{
+        justify-content: center;
+      }
+
+      img {
+        max-height: 650px;
+        object-fit: cover;
+        @media #{$sm}{
+          height: auto;
+        }
+      }
+    }
+
+    .hero__img_small {
+      position: absolute;
+    }
+
+    .hero__img_top {
+      top: 19%;
+      right: -93px;
+    }
+
+      .hero__img_bottom {
+        bottom: -60px;
+        left: 14px;
+    }
+  }
+
+  .slick-dots {
+    bottom: -147px;
+    right: -51px;
+    @media #{$md}{
+      bottom: -70px;
+    }
+
+    li button::before {
+      font-size: 0;
+      content: "";
+      width: 30px;
+      height: 4px;
+      background: $secondary-color;
+      opacity: 1;
+      transition: all 0.5s ease;
+    }
+
+    li button:hover::before {
+      opacity: 0.5;
+    }
+
+    li.slick-active button::before {
+      background-color: $text-color;
+      opacity: 1;
+    }
+
+    li.slick-active button:hover::before {
+      opacity: 0.5;
+    }
+
+    li:not(:last-child) {
+      margin-right: 17px;
+    }
+  }
+}

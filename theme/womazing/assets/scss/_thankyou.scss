@@ -1,0 +1,66 @@
+/* Thank-you */
+
+.head-thank-you__content {
+  padding: 146px 0 183px;
+}
+.thank-you__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 130px;
+
+  @media #{$md} {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 70px;
+  }
+
+  .thank-you__info {
+    display: flex;
+    align-items: center;
+
+    @media #{$md} {
+      margin-bottom: 30px;
+    }
+
+    &:before {
+      content: '';
+      display: block;
+      background: url("../img/order_check.svg") no-repeat center center;
+      width: 72px;
+      height: 84px;
+      margin: 0 44px 0 12px;
+      flex-shrink: 0;
+
+      @media #{$xs} {
+        margin: 0 15px 0 0;
+      }
+    }
+
+    .thank-you__text-wrap {
+      display: flex;
+      flex-direction: column;
+      padding: 10px 0;
+
+      .thank-you__title {
+        padding-bottom: 19px;
+        margin-bottom: 0;
+        font-size: 25px;
+        letter-spacing: $text-letter-spacing;
+
+        @media #{$xs} {
+          font-size: 20px;
+        }
+      }
+
+      .thank-you__text {
+        margin-bottom: 0;
+        letter-spacing: 0.028em;
+      }
+    }
+  }
+  .thank-you__button {
+    padding: 21px 49px;
+  }
+}
+

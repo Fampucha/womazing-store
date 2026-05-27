@@ -1,0 +1,27 @@
+@font-face {
+  font-family: "Raleway";
+  src: url("../fonts/Raleway-VariableFont_wght.ttf");
+}
+
+  @import 'variables';
+  @import 'extends';
+  @import "specification";
+
+  @import 'header';
+  @import "hero";
+  @import "new-collection";
+  @import "important";
+  @import "team";
+
+  @import "about";
+  @import "contact";
+  @import "shop";
+  @import "product-card";
+  @import "single-page";
+  @import "cart";
+  @import "checkout";
+  @import "thankyou";
+
+  @import "modal";
+
+  @import 'footer';

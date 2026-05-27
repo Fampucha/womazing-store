@@ -1,0 +1,254 @@
+/* Cart */
+
+.head-cart__content {
+  padding-bottom: 175px;
+}
+.cart-empty-message {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 130px;
+
+  @media #{$xs} {
+    padding-bottom: 70px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+.cart-items {
+  .cart__header {
+    padding: 26px 0;
+    border-bottom: 1px solid #ddd;
+    font-weight: $title_font_weight;
+    font-size: 20px;
+
+    @media #{$sm} {
+      font-size: 17px;
+    }
+
+    .cart__header_price {
+      padding-left: 2px;
+      @media #{$md} {
+        padding-left: 0;
+      }
+    }
+    .cart__header_quantity {
+      padding-left: 4px;
+      @media #{$md} {
+        padding-left: 0;
+      }
+    }
+    .cart__header_total {
+      padding-left: 5px;
+      @media #{$md} {
+        padding-left: 0;
+      }
+    }
+  }
+}
+
+.cart-item {
+  padding-top: 49px;
+  font-weight: $title_font_weight;
+
+  @media #{$sm} {
+    font-size: 15px;
+  }
+
+  .remove {
+    font-size: 43px;
+    text-decoration: none;
+    font-weight: 100;
+    margin-left: -4px;
+    padding-right: 18px;
+  }
+
+  .cart-item__info {
+    display: flex;
+    align-items: center;
+    .cart-item__img {
+      @media #{$xs} {
+        display: none;
+      }
+      img {
+        width: 125px;
+        height: 180px;
+        object-fit: cover;
+        margin-left: -38px;
+
+        @media #{$sm} {
+          width: 70px;
+          height: 100px;
+        }
+      }
+    }
+
+
+    .cart-item__title {
+      padding-left: 36px;
+      @media #{$xs} {
+        padding-left: 0;
+      }
+    }
+  }
+  .cart-item__price {
+    padding-left: 2px;
+    @media #{$md} {
+      padding-left: 0;
+    }
+  }
+  .cart-item__quantity {
+    padding-left: 4px;
+    @media #{$md} {
+      padding-left: 0;
+    }
+
+    .quantity {
+      input {
+        width: 47px;
+        height: 47px;
+        border: 1px solid #AFAFAF;
+        text-align: center;
+
+        /* Chrome, Edge, Safari */
+        &::-webkit-outer-spin-button,
+        &::-webkit-inner-spin-button {
+          -webkit-appearance: none;
+          margin: 0;
+        }
+
+        /* Firefox */
+        -moz-appearance: textfield;
+      }
+    }
+  }
+  .cart-item__total {
+    padding-left: 5px;
+    @media #{$md} {
+      padding-left: 0;
+    }
+  }
+}
+
+.cart-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 75px;
+  position: relative;
+
+  @media #{$md} {
+    font-size: 15px;
+  }
+  @media #{$sm} {
+    flex-wrap: wrap;
+  }
+  @media #{$xs} {
+    justify-content: center;
+  }
+
+    .coupon {
+      display: flex;
+      gap: 17px;
+      align-items: center;
+
+      input {
+        width: 255px;
+        padding: 22px 0;
+        @extend %input;
+
+        @media #{$md} {
+          width: 200px;
+
+          &::placeholder {
+            font-size: 15px;
+          }
+        }
+        @media #{$xs} {
+          width: 110px;
+        }
+      }
+    }
+
+    .refresh-btn {
+      position: absolute;
+      right: 0;
+      top: -5px;
+      margin-right: 33px;
+      padding: 22px 51px;
+      @media #{$md} {
+        margin-right: 0;
+        position: static;
+      }
+      @media (max-width: 652px) {
+        margin-top: 30px;
+      }
+    }
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 130px;
+
+  @media #{$xs} {
+    padding-bottom: 70px;
+  }
+
+  .cart-summary {
+    width: 100%;
+    max-width: 538px;
+
+    &__subtotal {
+      margin: 88px 0 28px;
+      @media #{$xs} {
+        text-align: center;
+        margin: 50px 0 28px;
+      }
+
+      .amount {
+        padding-left: 8px;
+      }
+    }
+
+    &__checkout {
+      display: flex;
+
+      @media #{$xs} {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    &__total {
+      padding: 22px 50px 24px 29px;
+      margin-right: 15px;
+      background: $section-bg-color;
+      font-size: 25px;
+      font-weight: $title_font_weight;
+
+      @media #{$xs} {
+        margin-right: 0;
+      }
+
+      .amount {
+        padding-left: 78px;
+        font-weight: $title_font_weight;
+
+        @media #{$xs} {
+          padding-left: 50px;
+        }
+      }
+    }
+
+    .checkout-btn {
+      width: 178px;
+
+      @media #{$xs} {
+        margin-top: 20px;
+      }
+    }
+  }
+}
+

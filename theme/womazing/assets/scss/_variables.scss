@@ -1,0 +1,25 @@
+/* Variables */
+
+// Text
+  $font : "Raleway", sans-serif;
+  $title_font_weight : 500;
+  $text_font_weight : 400;
+  $text-line-height: 1.4em;
+  $text-letter-spacing: 0.02em;
+
+//Colors
+  $primary-color : #6E9C9F;
+  $additional-primary-color : #998E78;
+  $secondary-color : #D1D1D1;
+  $text-color : #000000;
+  $bg-color : #ffffff;
+  $section-bg-color : #F1EADC;
+
+/* Responsive */
+
+$laptop: '(min-width: 1200px)';
+$lg :'(max-width: 1199px)';
+$md:'(max-width: 991px)';
+$sm: '(max-width: 767px)';
+$xs:'(max-width: 575px)';
+

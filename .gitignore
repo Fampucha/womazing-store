@@ -1,0 +1,29 @@
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+
+# WordPress
+wp-config.php
+
+# Build / cache
+.cache/
+sass-cache/
+dist/
+build/
+
+# Backup temp files
+*.tmp

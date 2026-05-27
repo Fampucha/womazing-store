@@ -1,0 +1,126 @@
+/* Team */
+
+.team {
+  .team__content {
+    margin-bottom: 130px;
+    padding-top: 130px;
+    @media #{$md}{
+      margin-bottom: 80px;
+    }
+
+    .team__section-title {
+      padding-bottom: 83px;
+    }
+    .team__slider {
+      margin-bottom: 0;
+
+      .slick-list {
+        overflow: hidden;
+      }
+      img {
+        width: 100%;
+        display: block;
+      }
+
+      .slick-prev {
+        left: -61px;
+        top: 232px;
+        @media #{$md}{
+          left: 10px;
+          z-index: 5;
+        }
+
+        &:before {
+          content: '';
+          background: url("../img/arrow-l.svg") no-repeat center center;
+          width: 28px;
+          height: 14px;
+          display: block;
+          opacity: 1;
+          transition: all 0.5s ease;
+        }
+
+        &:hover::before {
+          background: url("../img/arrow-l-h.svg") no-repeat center center;
+        }
+      }
+
+      .slick-next {
+        right: -48px;
+        top: 232px;
+        @media #{$md}{
+          right: 15px;
+          z-index: 5;
+        }
+
+        &:before {
+          content: '';
+          background: url("../img/arrow-r.svg") no-repeat center center;
+          width: 28px;
+          height: 14px;
+          display: block;
+          opacity: 1;
+          transition: all 0.5s ease;
+        }
+
+        &:hover::before {
+          background: url("../img/arrow-r-h.svg") no-repeat center center;
+        }
+      }
+
+      .slick-dots {
+        left: -6px;
+        bottom: 48px;
+
+        li button::before {
+          font-size: 0;
+          content: "";
+          width: 30px;
+          height: 4px;
+          background: #FFFFFF36;
+          opacity: 1;
+          transition: all 0.5s ease;
+        }
+
+        li button:hover::before {
+          opacity: 0.5;
+        }
+
+        li.slick-active button::before {
+          background-color: $bg-color;
+          opacity: 1;
+        }
+
+        li.slick-active button:hover::before {
+          opacity: 0.5;
+        }
+
+        li:not(:last-child) {
+          margin-right: 17px;
+        }
+      }
+    }
+
+    .team__description-content {
+      padding-left: 3px;
+      .team__title {
+        margin-bottom: 16px;
+        letter-spacing: -0.04em;
+        @media #{$md}{
+          padding-top: 30px;
+        }
+      }
+      .team__text {
+        padding: 13px 0;
+        letter-spacing: 0.027em;
+        @media #{$md}{
+          padding: 20px 0;
+        }
+
+        p:first-of-type {
+          padding-bottom: 9.5px;
+        }
+      }
+    }
+  }
+}

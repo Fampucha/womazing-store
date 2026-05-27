@@ -1,0 +1,146 @@
+/* Modal */
+
+.callback-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all .5s ease;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(110, 156, 159, 0.95);
+  }
+
+  &__content {
+    position: relative;
+    max-width: 490px;
+    width: 100%;
+    margin: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    background: $bg-color;
+    padding: 70px;
+    margin-top: 5px;
+    box-sizing: border-box;
+
+    @media #{$xs}{
+      width: auto;
+      margin: 0 15px;
+      padding: 30px 20px;
+    }
+
+    h2.gform_title {
+      font-size: 25px;
+      text-align: center;
+      margin-bottom: 40px;
+      margin-top: 2px;
+      letter-spacing: $text-letter-spacing;
+    }
+
+    div#gform_fields_3.gform_fields.top_label.form_sublabel_below.description_below.validation_below {
+      gap: 37px;
+      column-gap: 25px;
+
+      @media #{$xs}{
+        column-gap: 15px;
+      }
+
+      input#input_3_4_3,
+      input#input_3_3.large,
+      input#input_3_1.large {
+        padding: 0 0 16px;
+        @extend %input;
+
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+      }
+    }
+
+
+    div.gform_footer.gform_footer.top_label {
+      margin-top: 35px;
+      display: block;
+    }
+
+    input#gform_submit_button_3.gform_button.button {
+      @extend %button;
+
+      width: 332px;
+      font-size: 17px;
+      box-sizing: border-box;
+      padding: 25px 50px;
+      font-weight: $text_font_weight;
+      letter-spacing: $text-letter-spacing;
+      @media #{$md}{
+        width: 100%;
+      }
+    }
+
+    div#gform_confirmation_message_3.gform_confirmation_message_3.gform_confirmation_message {
+      font-size: 25px;
+      font-weight: $title_font_weight;
+      padding-bottom: 35px;
+    }
+  }
+
+  &__close {
+    position: absolute;
+    top: 34px;
+    right: 31px;
+    background: url("../img/close.svg") no-repeat center center;
+    width: 14.5px;
+    height: 14.5px;
+    border: none;
+    cursor: pointer;
+
+    @media #{$xs}{
+      top: 20px;
+      right: 20px;
+    }
+  }
+
+  &.is-confirmation {
+    .callback-modal__content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      max-width: 568px;
+    }
+
+    #gform_confirmation_wrapper_3 {
+      width: 100%;
+      text-align: center;
+    }
+
+    #gform_confirmation_message_3 {
+      text-align: center;
+
+      @media #{$xs}{
+        font-size: 20px;
+      }
+    }
+
+    .callback-confirm-btn {
+      margin: auto;
+    }
+
+    .callback-modal__close {
+      display: none !important;
+    }
+
+    button.callback-confirm-btn {
+      @extend %button-ghost;
+    }
+  }
+}

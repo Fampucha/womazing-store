@@ -1,0 +1,150 @@
+/* Contact */
+
+.head-contact__content {
+  .head-contact__title {
+    padding-left: 2px;
+    letter-spacing: $text-letter-spacing;
+    @media #{$md}{
+      padding-left: 0;
+    }
+  }
+  .head-contact__breadcrumb {
+    padding-left: 2px;
+    @media #{$md}{
+      padding-left: 0;
+    }
+  }
+}
+.contact-map {
+  padding-bottom: 130px;
+  @media #{$sm}{
+    padding-bottom: 70px;
+  }
+
+  .contact-map__content {
+    position: relative;
+    width: 100%;
+    padding-bottom: 42.9%;
+    height: 0;
+    overflow: hidden;
+
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
+}
+
+.contacts {
+  padding-bottom: 130px;
+  @media #{$sm}{
+    padding-bottom: 70px;
+  }
+
+  .contacts__label {
+    font-size: 17px;
+    margin-bottom: 25px;
+    padding-top: 2px;
+    @media #{$sm}{
+      font-size: 15px;
+    }
+    @media #{$xs} {
+      padding-top: 30px;
+    }
+  }
+  .contacts__value {
+    font-size: 20px;
+    letter-spacing: 0.025em;
+    @media #{$sm}{
+      font-size: 17px;
+    }
+  }
+
+  .col-sm-4:nth-of-type(3) {
+    padding-left: 17px;
+
+    @media #{$md}{
+      padding-left: 15px;
+    }
+  }
+}
+
+.contact-form {
+  padding-bottom: 130px;
+
+  input,
+  textarea {
+    width: 100%;
+  }
+
+  h2.gform_title {
+    font-size: 25px;
+    padding-bottom: 62px;
+  }
+
+  #gform_fields_2 {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    row-gap: 36px;
+
+    > .gfield {
+      grid-column: 1 / -1;
+    }
+  }
+
+  #field_2_1 .ginput_container,
+  #field_2_3 .ginput_container,
+  #field_2_4 .ginput_container {
+    width: calc(100% / 12 * 4);
+    @media #{$md} {
+      width: calc(100% / 12 * 6);
+    }
+    @media #{$sm} {
+      width: calc(100% / 12 * 11);
+    }
+  }
+
+  #field_2_5 .ginput_container {
+    width: calc(100% / 12 * 5);
+    @media #{$md} {
+      width: calc(100% / 12 * 7);
+    }
+    @media #{$sm} {
+      width: 100%;
+    }
+  }
+
+  input#input_2_1.small,
+  input#input_2_3.small,
+  input#input_2_4.small,
+  textarea#input_2_5.textarea.small{
+    padding: 0 0 16px;
+    @extend %input;
+  }
+
+  div.gform-footer.gform_footer.top_label {
+    margin-top: 2px;
+    font-size: 17px;
+
+    input#gform_submit_button_2.gform_button.button {
+      @extend %button;
+      letter-spacing: 0.15em;
+      padding: 26px 49px;
+    }
+  }
+
+  .gform_confirmation_wrapper {
+    display: block !important;
+
+    .gform_confirmation_message {
+      background: $section-bg-color;
+      padding: 30px 76px;
+      max-width: 373px;
+    }
+  }
+
+}
+

@@ -1,0 +1,97 @@
+/* About */
+
+.head-about__content {
+  .head-about__title {
+     letter-spacing: $text-letter-spacing;
+     padding-left: 2px;
+    @media #{$md}{
+      padding-left: 0;
+    }
+   }
+  .head-about__breadcrumb {
+    padding-left: 2px;
+    @media #{$md}{
+      padding-left: 0;
+    }
+  }
+}
+
+.about-details__content {
+  padding-bottom: 130px;
+  @media #{$md}{
+    padding-bottom: 70px;
+  }
+
+  .about-details__item {
+    padding-bottom: 130px;
+    @media #{$md}{
+      padding-bottom: 70px;
+    }
+
+    .about-details__image img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .about-details__desc {
+      width: 542px;
+      @media #{$md}{
+        width: 100%;
+      }
+
+      .about-details__title {
+        font-size: 25px;
+        padding-top: 20px;
+        letter-spacing: $text-letter-spacing;
+        @media #{$md}{
+          padding: 30px 0;
+        }
+      }
+
+      .about-details__text {
+        padding-top: 41px;
+        letter-spacing: 0.026em;
+        p:first-of-type {
+          margin-bottom: 25px;
+        }
+
+        @media #{$md}{
+          padding-top: 0;
+        }
+      }
+    }
+
+    &:first-child {
+      .about-details__desc {
+        margin-left: -32px;
+        @media #{$md}{
+          margin-left: 0;
+        }
+      }
+    }
+
+    &:nth-of-type(2) {
+      .about-details__image {
+        margin-left: 2px;
+
+        @media #{$md}{
+          margin-left: 0;
+        }
+      }
+    }
+  }
+
+  .about-details__button {
+    margin-left: 12px;
+    width: 221px;
+    padding: 21px 50px;
+    letter-spacing: 0.04em;
+
+    @media #{$md}{
+      margin-left: 0;
+    }
+  }
+}
+
+
